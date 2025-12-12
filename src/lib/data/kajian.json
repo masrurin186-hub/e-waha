@@ -1,0 +1,153 @@
+{
+  "kajianRutin": [
+    {
+      "nama": "Tafsir Jalalain",
+      "pengajar": "KH. Ahmad Wahab, Lc., M.A.",
+      "waktu": "Senin, Rabu, Jumat - 08:00-09:30",
+      "tingkat": "Menengah-Lanjut",
+      "deskripsi": "Kajian tafsir Al-Qur'an dengan pendekatan klasik dan kontemporer",
+      "peserta": "Santri MA dan Pengajar"
+    },
+    {
+      "nama": "Sahih Bukhari",
+      "pengajar": "Ust. Dr. Muhammad Ridwan, Lc., M.A.",
+      "waktu": "Selasa, Kamis - 19:30-21:00",
+      "tingkat": "Lanjut",
+      "deskripsi": "Studi mendalam hadits-hadits pilihan dalam Sahih Bukhari",
+      "peserta": "Santri MA Kelas XII"
+    },
+    {
+      "nama": "Fiqh Al-Muhadzab",
+      "pengajar": "Ust. Ahmad Fauzi, S.Ag., M.Pd.I.",
+      "waktu": "Sabtu - 13:00-15:00",
+      "tingkat": "Menengah",
+      "deskripsi": "Kajian fiqh praktis dalam kehidupan sehari-hari",
+      "peserta": "Santri MTs dan MA"
+    },
+    {
+      "nama": "Nahwu Alfiyah Ibn Malik",
+      "pengajar": "Ust. Abdul Rahman, S.Pd.I.",
+      "waktu": "Minggu - 07:00-08:30",
+      "tingkat": "Menengah-Lanjut",
+      "deskripsi": "Penguasaan tata bahasa Arab melalui syair Alfiyah",
+      "peserta": "Santri MTs Kelas VIII-IX dan MA"
+    },
+    {
+      "nama": "Aqidah Ahl Sunnah",
+      "pengajar": "Usth. Fatimah Az-Zahra, S.Ag., M.A.",
+      "waktu": "Jumat - 15:30-17:00",
+      "tingkat": "Semua Tingkat",
+      "deskripsi": "Pemahaman aqidah Islam yang benar menurut Ahl Sunnah wal Jamaah",
+      "peserta": "Seluruh Santri"
+    },
+    {
+      "nama": "Tasawuf Al-Hikam",
+      "pengajar": "KH. Ahmad Wahab, Lc., M.A.",
+      "waktu": "Minggu - 19:30-21:00",
+      "tingkat": "Lanjut",
+      "deskripsi": "Kajian tasawuf praktis untuk pembersihan jiwa",
+      "peserta": "Santri MA dan Alumni"
+    }
+  ],
+  "kitabUtama": [
+    {
+      "nama": "Al-Qur'an dan Tafsirnya",
+      "bidang": "Tafsir",
+      "tingkat": "Semua"
+    },
+    {
+      "nama": "Sahih Bukhari & Muslim",
+      "bidang": "Hadits",
+      "tingkat": "Lanjut"
+    },
+    {
+      "nama": "Fiqh Al-Muhadzab",
+      "bidang": "Fiqh",
+      "tingkat": "Menengah"
+    },
+    {
+      "nama": "Alfiyah Ibn Malik",
+      "bidang": "Nahwu",
+      "tingkat": "Menengah"
+    },
+    {
+      "nama": "Matan Jurumiyah",
+      "bidang": "Nahwu",
+      "tingkat": "Dasar"
+    },
+    {
+      "nama": "Aqidah Tahawiyah",
+      "bidang": "Aqidah",
+      "tingkat": "Menengah"
+    },
+    {
+      "nama": "Al-Hikam Ibn Athaillah",
+      "bidang": "Tasawuf",
+      "tingkat": "Lanjut"
+    },
+    {
+      "nama": "Bulughul Maram",
+      "bidang": "Hadits",
+      "tingkat": "Menengah"
+    }
+  ],
+  "metodePembelajaran": [
+    {
+      "metode": "Sorogan",
+      "deskripsi": "Santri membaca kitab di hadapan ustadz secara individual",
+      "icon": "👨‍🎓"
+    },
+    {
+      "metode": "Bandongan",
+      "deskripsi": "Ustadz membacakan dan menjelaskan kitab kepada santri",
+      "icon": "👥"
+    },
+    {
+      "metode": "Halaqah",
+      "deskripsi": "Diskusi kelompok kecil dengan bimbingan ustadz",
+      "icon": "💬"
+    },
+    {
+      "metode": "Mudzakarah",
+      "deskripsi": "Diskusi dan presentasi antar santri tentang materi kajian",
+      "icon": "🗣️"
+    }
+  ],
+  "programKhusus": [
+    {
+      "nama": "Intensive Arabic Program",
+      "durasi": "3 Bulan",
+      "target": "Kemampuan percakapan dan pemahaman teks Arab",
+      "peserta": "Santri Baru"
+    },
+    {
+      "nama": "Daurah Kitab Kuning",
+      "durasi": "1 Minggu",
+      "target": "Penguasaan kitab tertentu secara intensif",
+      "peserta": "Santri Tingkat Lanjut"
+    },
+    {
+      "nama": "Workshop Metodologi Kajian",
+      "durasi": "2 Hari",
+      "target": "Teknik memahami dan mengkaji kitab kuning",
+      "peserta": "Santri MA"
+    }
+  ],
+  "biayaPendidikan": [
+    {
+      "jenis": "SPP Pondok",
+      "keterangan": "Biaya tahunan untuk kebutuhan pondok pesantren",
+      "frekuensi": "Tahunan"
+    },
+    {
+      "jenis": "SPP Sekolah",
+      "keterangan": "Biaya tahunan untuk kebutuhan pendidikan formal sekolah",
+      "frekuensi": "Tahunan"
+    },
+    {
+      "jenis": "Seragam",
+      "keterangan": "Biaya seragam tahunan untuk kebutuhan sekolah dan pondok",
+      "frekuensi": "Tahunan"
+    }
+  ]
+}

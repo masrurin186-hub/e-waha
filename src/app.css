@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+/* Custom background color - army green to white gradient */
+body {
+	background: linear-gradient(135deg, #4B5320 0%, #FFFFFF 100%);
+	background-attachment: fixed;
+	background-size: cover;
+	min-height: 100vh;
+	margin: 0;
+}
+
+html {
+	height: 100%;
+}

@@ -1,0 +1,120 @@
+{
+  "syaratUmum": [
+    "Beragama Islam dan berkomitmen menjalankan ajaran Islam",
+    "Sehat jasmani dan rohani (surat keterangan dokter)",
+    "Berkelakuan baik (surat keterangan dari sekolah asal)",
+    "Mengisi formulir pendaftaran dengan lengkap dan benar",
+    "Menyerahkan berkas persyaratan sesuai ketentuan",
+    "Mengikuti seluruh rangkaian tes seleksi",
+    "Bersedia mengikuti peraturan dan tata tertib pesantren"
+  ],
+  "berkasPersyaratan": [
+    "Fotokopi Akta Kelahiran (2 lembar)",
+    "Fotokopi Kartu Keluarga (2 lembar)",
+    "Fotokopi KTP Orang Tua/Wali (2 lembar)",
+    "Pas foto terbaru 3x4 (6 lembar)",
+    "Surat keterangan sehat dari dokter",
+    "Surat keterangan berkelakuan baik dari sekolah",
+    "Fotokopi ijazah/SKHUN terakhir (2 lembar)",
+    "Surat pernyataan kesanggupan dari orang tua/wali"
+  ],
+  "jadwalPendaftaran": [
+    {
+      "periode": "Gelombang 1",
+      "tanggal": "1 Januari - 31 Maret 2024",
+      "keterangan": "Potongan biaya 15%"
+    },
+    {
+      "periode": "Gelombang 2",
+      "tanggal": "1 April - 31 Mei 2024",
+      "keterangan": "Potongan biaya 10%"
+    },
+    {
+      "periode": "Gelombang 3",
+      "tanggal": "1 Juni - 31 Juli 2024",
+      "keterangan": "Potongan biaya 5%"
+    }
+  ],
+  "prosedurPendaftaran": [
+    {
+      "step": 1,
+      "judul": "Pengambilan Formulir",
+      "deskripsi": "Ambil formulir di kantor pesantren atau download online"
+    },
+    {
+      "step": 2,
+      "judul": "Pengisian Formulir",
+      "deskripsi": "Isi formulir dengan lengkap dan jelas"
+    },
+    {
+      "step": 3,
+      "judul": "Penyerahan Berkas",
+      "deskripsi": "Serahkan formulir dan berkas persyaratan"
+    },
+    {
+      "step": 4,
+      "judul": "Pembayaran Pendaftaran",
+      "deskripsi": "Bayar biaya pendaftaran Rp 250.000"
+    },
+    {
+      "step": 5,
+      "judul": "Tes Seleksi",
+      "deskripsi": "Mengikuti tes akademik, baca Al-Qur'an, dan wawancara"
+    },
+    {
+      "step": 6,
+      "judul": "Pengumuman",
+      "deskripsi": "Pengumuman hasil seleksi via website dan papan pengumuman"
+    },
+    {
+      "step": 7,
+      "judul": "Daftar Ulang",
+      "deskripsi": "Daftar ulang bagi yang diterima dengan melengkapi pembayaran"
+    }
+  ],
+  "tesSeleksi": [
+    {
+      "jenis": "Tes Akademik",
+      "deskripsi": "Matematika, Bahasa Indonesia, IPA, dan Pengetahuan Umum"
+    },
+    {
+      "jenis": "Tes Baca Al-Qur'an",
+      "deskripsi": "Kemampuan membaca Al-Qur'an dengan tajwid yang benar"
+    },
+    {
+      "jenis": "Tes Hafalan",
+      "deskripsi": "Hafalan surat-surat pendek dan doa sehari-hari"
+    },
+    {
+      "jenis": "Wawancara",
+      "deskripsi": "Wawancara calon santri dan orang tua/wali"
+    }
+  ],
+  "kontakPendaftaran": {
+    "alamat": "Jl. Tongkol No.32, Sukalipuro, Dermo, Kec. Bangil, Pasuruan, Jawa Timur 67153",
+    "telepon": "0812-2220-8883",
+    "whatsapp": "0812-3456-7890",
+    "email": "ppdb@ppwhbangil.id",
+    "jam_operasional": "Senin - Sabtu: 08:00 - 16:00 WIB"
+  },
+  "biayaPendidikan": {
+    "mts": {
+      "nama": "Madrasah Tsanawiyah (MTs)",
+      "biaya_masuk": 9500000,
+      "spp_bulan": 750000,
+      "makan": 450000,
+      "asrama": 350000,
+      "seragam": 900000,
+      "kegiatan": 250000
+    },
+    "ma": {
+      "nama": "Madrasah Aliyah (MA)",
+      "biaya_masuk": 10500000,
+      "spp_bulan": 850000,
+      "makan": 500000,
+      "asrama": 400000,
+      "seragam": 1000000,
+      "kegiatan": 300000
+    }
+  }
+}

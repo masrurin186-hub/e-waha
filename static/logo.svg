@@ -1,0 +1,21 @@
+<svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Green background shield shape -->
+  <path d="M50 5 L85 25 L85 65 Q85 85 50 95 Q15 85 15 65 L15 25 Z" fill="#059669" stroke="#047857" stroke-width="2"/>
+  
+  <!-- Islamic crescent -->
+  <circle cx="50" cy="35" r="12" fill="#fff"/>
+  <circle cx="55" cy="35" r="10" fill="#059669"/>
+  
+  <!-- Star -->
+  <polygon points="50,50 52,56 58,56 53,60 55,66 50,62 45,66 47,60 42,56 48,56" fill="#fff"/>
+  
+  <!-- Book/Quran -->
+  <rect x="35" y="65" width="30" height="20" rx="2" fill="#fff" stroke="#047857" stroke-width="1"/>
+  <line x1="40" y1="70" x2="60" y2="70" stroke="#047857" stroke-width="1"/>
+  <line x1="40" y1="75" x2="60" y2="75" stroke="#047857" stroke-width="1"/>
+  <line x1="40" y1="80" x2="60" y2="80" stroke="#047857" stroke-width="1"/>
+  
+  <!-- Text elements -->
+  <text x="50" y="25" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#fff">PP KHA</text>
+  <text x="50" y="92" font-family="Arial, sans-serif" font-size="6" text-anchor="middle" fill="#fff">BANGIL</text>
+</svg>

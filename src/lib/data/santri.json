@@ -1,0 +1,98 @@
+{
+  "statistikSantri": {
+    "total": 800,
+    "mi": 0,
+    "mts": 500,
+    "ma": 300,
+    "tahfidz": 0
+  },
+  "dataPerkembangan": [
+    {
+      "tahun": "2020",
+      "jumlah": 400
+    },
+    {
+      "tahun": "2021",
+      "jumlah": 500
+    },
+    {
+      "tahun": "2022",
+      "jumlah": 600
+    },
+    {
+      "tahun": "2023",
+      "jumlah": 700
+    },
+    {
+      "tahun": "2024",
+      "jumlah": 800
+    }
+  ],
+  "asalDaerah": [
+    {
+      "daerah": "Dalam Jawa",
+      "jumlah": 700,
+      "persentase": "87.5%"
+    },
+    {
+      "daerah": "Luar Jawa",
+      "jumlah": 20,
+      "persentase": "2.5%"
+    }
+  ],
+  "prestasiTahunIni": [
+    {
+      "nama": "Tim Debat",
+      "prestasi": "Juara 1 Tim Debat Tingkat Nasional",
+      "tingkat": "Nasional",
+      "detail": "Di UIN Siber Syekh Nurjati Cirebon"
+    },
+    {
+      "nama": "Olimpiade Matematika",
+      "prestasi": "Medali Perunggu Olimpiade Matematika",
+      "tingkat": "Nasional",
+      "detail": ""
+    },
+    {
+      "nama": "Ghina Araby",
+      "prestasi": "Juara 2 Gebyar Apresiasi Khazanah Araby (Gaza)",
+      "tingkat": "Nasional",
+      "detail": "Di UIN Maulana Malik Ibrahim Malang"
+    },
+    {
+      "nama": "LBB dan Variasi Formasi",
+      "prestasi": "Juara Utama 2 LBB dan Variasi Formasi",
+      "tingkat": "Provinsi",
+      "detail": "Di SMA N 1 Bangil"
+    },
+    {
+      "nama": "Lomba Shodou",
+      "prestasi": "Harapan 3 Lomba Shodou",
+      "tingkat": "Provinsi",
+      "detail": "Di Unesa Burabaya"
+    },
+    {
+      "nama": "Cipta dan Baca Puisi",
+      "prestasi": "Juara 2 Porseni Cabang Cipta dan Baca Puisi",
+      "tingkat": "Kabupaten/Kota",
+      "detail": "Di Kemenag Kabupaten Pasuruan"
+    }
+  ],
+  "programUnggulan": [
+    {
+      "nama": "Bahasa Arab",
+      "peserta": 1250,
+      "target": "Percakapan Aktif"
+    },
+    {
+      "nama": "Bahasa Inggris",
+      "peserta": 1250,
+      "target": "TOEFL 450+"
+    },
+    {
+      "nama": "Komputer",
+      "peserta": 890,
+      "target": "Microsoft Office"
+    }
+  ]
+}
